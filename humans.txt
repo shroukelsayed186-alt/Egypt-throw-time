@@ -1,0 +1,7 @@
+/* TEAM */
+Project Owner & Original Developer: Shorouk Elsayed (شروق السيد)
+
+/* SITE */
+Egypt Through Time · بوابة الزمن
+© 2026 Shorouk Elsayed. All Rights Reserved.
+Standards: HTML5, CSS3, TypeScript · Components: React, Three.js, Vite
