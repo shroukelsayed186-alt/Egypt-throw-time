@@ -1,0 +1,6 @@
+node_modules
+dist
+tests/screenshots
+*.local
+standalone
+public/media/film/*.mp4

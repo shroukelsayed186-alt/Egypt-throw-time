@@ -1,0 +1,25 @@
+<!doctype html>
+<!-- Copyright © 2026 Shorouk Elsayed. All Rights Reserved. Egypt Through Time · بوابة الزمن — "The Gate of Time" film renderer -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <title>The Gate of Time · بوابة الزمن</title>
+  <style>
+    @font-face { font-family: 'Reem Kufi'; font-weight: 500; src: url(/film-assets/fonts/reem-kufi-arabic-500-normal.woff2) format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+    @font-face { font-family: 'Reem Kufi'; font-weight: 700; src: url(/film-assets/fonts/reem-kufi-arabic-700-normal.woff2) format('woff2'); unicode-range: U+0600-06FF, U+0750-077F, U+FB50-FDFF, U+FE70-FEFF; }
+    @font-face { font-family: 'Reem Kufi'; font-weight: 500; src: url(/film-assets/fonts/reem-kufi-latin-500-normal.woff2) format('woff2'); unicode-range: U+0000-00FF; }
+    @font-face { font-family: 'Reem Kufi'; font-weight: 700; src: url(/film-assets/fonts/reem-kufi-latin-700-normal.woff2) format('woff2'); unicode-range: U+0000-00FF; }
+    @font-face { font-family: 'Cormorant Garamond'; font-weight: 500; src: url(/film-assets/fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-weight: 600; src: url(/film-assets/fonts/cormorant-garamond-latin-600-normal.woff2) format('woff2'); }
+    @font-face { font-family: 'Cormorant Garamond'; font-weight: 700; src: url(/film-assets/fonts/cormorant-garamond-latin-700-normal.woff2) format('woff2'); }
+    html, body { margin: 0; background: #000; }
+    canvas { display: block; max-width: 100vw; }
+    .warm { font-family: 'Reem Kufi'; position: absolute; opacity: 0; } .warm2 { font-family: 'Cormorant Garamond'; position: absolute; opacity: 0; }
+  </style>
+</head>
+<body>
+  <canvas id="out"></canvas>
+  <span class="warm">بوابة الزمن <b>EGYPT</b></span><span class="warm2">EGYPT THROUGH TIME <b>SE</b></span>
+  <script type="module" src="/src/film/main.ts"></script>
+</body>
+</html>

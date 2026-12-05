@@ -1,0 +1,25 @@
+Egypt Through Time · بوابة الزمن
+Copyright © 2026 Shorouk Elsayed (شروق السيد). All Rights Reserved.
+
+Project Owner & Original Developer: Shorouk Elsayed.
+
+This software, its source code, interface design, original illustrations, animations, film, audio guide,
+original texts, and the "SE" monogram and creator signature are the property of Shorouk Elsayed.
+
+No part of this project may be copied, modified, published, distributed, sublicensed or sold, in whole or
+in part, without prior written permission from the copyright holder, except where the third-party licences
+listed below apply to their own material.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED.
+
+----------------------------------------------------------------------------------------------------
+Third-party material (keeps its own licence)
+
+- Museum photographs: The Cleveland Museum of Art Open Access and The Metropolitan Museum of Art
+  Open Access — CC0 1.0. Each image in the site names its museum, accession number and record link.
+- 3D body (src/assets/mannequin.glb): a Mixamo character distributed with the Three.js examples.
+  The clothing, jewelry and crowns fitted to it are original work of this project.
+- Fonts: Reem Kufi, IBM Plex Sans Arabic, Cormorant Garamond, Inter, Noto Sans Egyptian Hieroglyphs —
+  SIL Open Font License 1.1.
+- Libraries (see package.json): React, Three.js, Vite, Tailwind CSS, Framer Motion, Lucide, idb-keyval —
+  MIT / ISC licences.
